@@ -3,10 +3,10 @@ import { TRACKS, VIBES } from "./tracks.js";
 import { buildMix, relevanceScore, formatTime, REL_ORDER, RELEVANCE_STYLE } from "./engine.js";
 
 const PLAYLISTS = [
-  { id: "p1", name: "GYM SONGS 💪 (for girlies) 2026", sub: "Playlist · The music enthusiast", color: "#c8102e", emoji: "💪" },
+  { id: "p1", name: "GYM SONGS 💪 (for boys) 2026", sub: "Playlist · The music enthusiast", color: "#c8102e", emoji: "💪" },
   { id: "p2", name: "Liked Songs", sub: "Playlist · 122 songs", color: "#4B0082", emoji: "♥" },
-  { id: "p3", name: "Haunted — Beyoncé", sub: "Playlist · Oona Katariina Kastari", color: "#8B0000", emoji: "👻" },
-  { id: "p4", name: "Flirting songs", sub: "Playlist · Bunny 🐰", color: "#ff69b4", emoji: "💕" },
+  { id: "p3", name: "Starboy — The Weeknd", sub: "Playlist · Late Night Vibes", color: "#8B0000", emoji: "⚡" },
+  { id: "p4", name: "Boys Night Drive", sub: "Playlist · Midnight Cruise", color: "#1e3a8a", emoji: "🏎️" },
   { id: "p5", name: "Tale of karma", sub: "Playlist · Dj Ashwin shetty", color: "#ff6600", emoji: "🎵" },
   { id: "p6", name: "Wedding 2024", sub: "Playlist · amritansu", color: "#8B6914", emoji: "💒" },
   { id: "p7", name: "Discovery Mix ✦", sub: "Playlist · Made for Prathamesh", color: "#1DB954", emoji: "◎", isDiscovery: true },
@@ -670,9 +670,9 @@ export default function App() {
           <div style={{ background: "linear-gradient(180deg,#1a3a2e 0%,#121212 100%)", padding: "24px 24px 0" }}>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 8, marginBottom: 24 }}>
               {[
-                { name: "GYM SONGS 💪 (for girlies) 2026", color: "#c8102e", emoji: "💪" },
+                { name: "GYM SONGS 💪 (for boys) 2026", color: "#c8102e", emoji: "💪" },
                 { name: "Liked Songs", color: "#4B0082", emoji: "♥" },
-                { name: "The Summer I Turned Pretty", color: "#8B4513", emoji: "🌸" },
+                { name: "Boys Workout & Phonk", color: "#2b2d42", emoji: "🔥" },
                 { name: "Shree Hanuman Chalisa", color: "#ff6600", emoji: "🙏" },
                 { name: "Slow Coffee, Slow Heart", color: "#006400", emoji: "☕" },
                 { name: "Ep. 17: Ritika Saraf", color: "#4169E1", emoji: "🎙️" },
@@ -747,7 +747,7 @@ export default function App() {
                 <div style={{ display: "flex", gap: 12 }}>
                   {[
                     { n: "Daily Mix 01", a: "Arijit Singh, Himesh...", c: "#ff6600" },
-                    { n: "Daily Mix 02", a: "Olivia Rodrigo, Katy...", c: "#9B59B6" },
+                    { n: "Daily Mix 02", a: "The Weeknd, Travis Scott...", c: "#9B59B6" },
                   ].map((m, i) => (
                     <div key={i} style={{ flex: 1, background: "#2a2a2a", borderRadius: 8, padding: 12, cursor: "pointer" }}>
                       <div
